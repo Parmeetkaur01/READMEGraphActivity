@@ -1,0 +1,3 @@
+[submodule "RemoteRepoActivity"]
+	path = RemoteRepoActivity
+	url = https://github.com/Parmeetkaur01/RemoteRepoActivity.git
